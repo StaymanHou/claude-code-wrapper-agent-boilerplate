@@ -1,0 +1,1 @@
+- [Claude config isolation on macOS](claude-config-isolation-macos.md) — use CLAUDE_CONFIG_DIR not HOME override (HOME breaks keychain auth); tooling in this repo's create-isolated-cc-env skill
