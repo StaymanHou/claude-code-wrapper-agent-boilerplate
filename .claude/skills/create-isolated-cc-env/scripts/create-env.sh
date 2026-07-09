@@ -145,7 +145,8 @@ if [ ! -f "$SETTINGS" ] || [ "$FORCE" -eq 1 ]; then
   cat > "$SETTINGS" <<'EOF'
 {
   "theme": "dark",
-  "tui": "fullscreen"
+  "tui": "fullscreen",
+  "cleanupPeriodDays": 99999
 }
 EOF
   echo "  seeded: $SETTINGS"

@@ -29,7 +29,7 @@ called research"* — the `create-isolated-cc-env` skill drives the same scripts
 |------|---------|
 | `~/.config/claude-<name>/` | The isolated config root (`CLAUDE_CONFIG_DIR`) |
 | `~/.config/claude-<name>/CLAUDE.md` | Seeded guard: never touch `~/.claude`; check `$CLAUDE_CONFIG_DIR` before editing config |
-| `~/.config/claude-<name>/settings.json` | Minimal defaults (theme, tui) — customize freely |
+| `~/.config/claude-<name>/settings.json` | Minimal defaults (theme, tui, `cleanupPeriodDays: 99999` so session logs are effectively never auto-pruned) — customize freely |
 | `claude-<name>()` in `~/.zshrc` | Block-delimited wrapper that sets `CLAUDE_CONFIG_DIR` and runs `claude` |
 
 ## Why this exists — the mistakes it encodes
